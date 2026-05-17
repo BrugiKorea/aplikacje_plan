@@ -1,7 +1,7 @@
 <?php
 
 use App\Service\Config;
-require_once "H:/aplikacje_plan/projekcik/src/Service/Config.php";
+require_once "D:/aplikacje_plan/projekcik/src/Service/Config.php";
 header('Content-Type: application/json; charset=utf-8');
 $pdo = new \PDO(Config::get('db_dsn'), Config::get('db_user'), Config::get('db_pass'));
 
