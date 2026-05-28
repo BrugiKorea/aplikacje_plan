@@ -1,3 +1,3 @@
-Repozytorium zawiera projekt uczelniany które polegał na tym by stworzyć nowy plan zajęć naszej uczelni.
+This repository contains a university project focused on creating a new course schedule for ZUT. 
 
-Pobieraliśmy wszystkie dane z zewnętrznego API do naszej bazy danych, a następnie stworzyliśmy prostą aplikacje która pozwalała na przeglądanie zajęć według różnej kategorii.
+We fetched all the data from an external API into our database, and then built a simple application that allows users to browse classes by various categories.
